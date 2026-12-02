@@ -2,9 +2,9 @@
 
 An interactive dashboard showing the **effective US tariff rate** on key consumer and industrial imports, by **country of origin**, with a **duty calculator** that estimates the duty on a shipment.
 
-**[▶ Open the live dashboard](https://YOUR-GITHUB-USERNAME.github.io/us-tariff-tracker/)**
+**[▶ Open the live dashboard](https://tenter14.github.io/us-tariff-tracker/)**
 
-![Dashboard screenshot](images/dashboard.png)
+![Dashboard screenshot](dashboard.png)
 
 ## Why
 
